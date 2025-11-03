@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SolarTech Solutions</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+    }
+    .hero {
+      background: linear-gradient(to right, #f9d423, #ff4e50);
+      color: white;
+      padding: 100px 0;
+      text-align: center;
+    }
+    .card img {
+      height: 180px;
+      object-fit: cover;
+    }
+    footer {
+      background-color: #212529;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 30px;
+    }
+    .pricing .card {
+      border: 2px solid #ffc107;
+      transition: transform 0.3s ease;
+    }
+    .pricing .card:hover {
+      transform: translateY(-5px);
+    }
+    .testimonial-card {
+      background: #fff8e1;
+      border-left: 5px solid #ffc107;
+      padding: 20px;
+      border-radius: 10px;
+    }
+    .gallery img {
+      border-radius: 10px;
+      transition: transform 0.3s;
+    }
+    .gallery img:hover {
+      transform: scale(1.05);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#">☀️ Debajit Bordoloi</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link active" href="#">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#products">Products</a></li>
+          <li class="nav-item"><a class="nav-link" href="#pricing">Pricing</a></li>
+          <li class="nav-item"><a class="nav-link" href="#testimonials">Testimonials</a></li>
+          <li class="nav-item"><a class="nav-link" href="#gallery">Gallery</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container">
+      <h1 class="display-5 fw-bold">Power Your Future with Clean Solar Energy</h1>
+      <p class="lead mt-3">Reliable, affordable, and sustainable solar solutions for homes and businesses.</p>
+      <button class="btn btn-light btn-lg mt-3" data-bs-toggle="modal" data-bs-target="#quoteModal">Request a Quote</button>
+    </div>
+  </section>
+
+  <!-- Products Section -->
+  <section id="products" class="py-5">
+    <div class="container">
+      <div class="text-center mb-4">
+        <h2 class="fw-bold">Our Solar Products</h2>
+        <p class="text-muted">High-efficiency solar systems tailored for every need</p>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="card h-100 shadow-sm">
+            <img src="image/a.png" class="card-img-top" alt="Solar Panels">
+            <div class="card-body text-center">
+              <h5 class="card-title">Solar Panels</h5>
+              <p class="card-text">Premium-quality photovoltaic panels ensuring maximum power generation.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="card h-100 shadow-sm">
+            <img src="image/b.jpg" class="card-img-top" alt="Solar Inverters">
+            <div class="card-body text-center">
+              <h5 class="card-title">Solar Inverters</h5>
+              <p class="card-text">Smart and efficient inverters to optimize your solar power system.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="card h-100 shadow-sm">
+            <img src="image/c.jpg" class="card-img-top" alt="Solar Batteries">
+            <div class="card-body text-center">
+              <h5 class="card-title">Solar Batteries</h5>
+              <p class="card-text">Store energy for nighttime use with our durable, long-life batteries.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pricing Section -->
+  <section id="pricing" class="py-5 bg-light pricing">
+    <div class="container">
+      <div class="text-center mb-5">
+        <h2 class="fw-bold">Our Solar Packages</h2>
+        <p class="text-muted">Choose a plan that fits your energy needs</p>
+      </div>
+
+      <div class="row g-4 justify-content-center">
+        <div class="col-md-4">
+          <div class="card text-center shadow-sm">
+            <div class="card-body">
+              <h5 class="card-title">Home Package</h5>
+              <h3 class="text-warning">₹25,000</h3>
+              <p>Up to 3KW System<br>Free Installation<br>2-Year Warranty</p>
+              <button class="btn btn-outline-warning" data-bs-toggle="modal" data-bs-target="#quoteModal">Get Quote</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="card text-center shadow-sm border-warning border-3">
+            <div class="card-body">
+              <h5 class="card-title">Business Package</h5>
+              <h3 class="text-warning">₹75,000</h3>
+              <p>Up to 10KW System<br>Priority Installation<br>5-Year Warranty</p>
+              <button class="btn btn-warning" data-bs-toggle="modal" data-bs-target="#quoteModal">Get Quote</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="card text-center shadow-sm">
+            <div class="card-body">
+              <h5 class="card-title">Industrial Package</h5>
+              <h3 class="text-warning">₹1,50,000</h3>
+              <p>Up to 25KW System<br>Dedicated Support<br>10-Year Warranty</p>
+              <button class="btn btn-outline-warning" data-bs-toggle="modal" data-bs-target="#quoteModal">Get Quote</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials Section -->
+  <section id="testimonials" class="py-5">
+    <div class="container">
+      <div class="text-center mb-5">
+        <h2 class="fw-bold">What Our Clients Say</h2>
+        <p class="text-muted">Trusted by hundreds of happy customers</p>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="testimonial-card shadow-sm">
+            <p>"SolarTech installed a 5KW system at my home — my electricity bills dropped by 80%! Excellent service."</p>
+            <h6 class="mt-3 fw-bold">— Ramesh Kumar, Guwahati</h6>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="testimonial-card shadow-sm">
+            <p>"Professional and reliable team. The solar panels work flawlessly even after two years."</p>
+            <h6 class="mt-3 fw-bold">— Priya Das, Dibrugarh</h6>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="testimonial-card shadow-sm">
+            <p>"We installed a 20KW system for our rice mill. SolarTech gave us the best pricing and maintenance support."</p>
+            <h6 class="mt-3 fw-bold">— Abhinav Energy Pvt. Ltd.</h6>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Project Gallery Section -->
+  <section id="gallery" class="py-5 bg-light">
+    <div class="container">
+      <div class="text-center mb-5">
+        <h2 class="fw-bold">Our Recent Installations</h2>
+        <p class="text-muted">Some of our successful solar projects</p>
+      </div>
+
+      <div class="row g-4 gallery">
+        <div class="col-md-4">
+          <img src="image/1.jpg" class="img-fluid shadow-sm" alt="Installation 1">
+        </div>
+        <div class="col-md-4">
+          <img src="image/2.jpg" class="img-fluid shadow-sm" alt="Installation 2">
+        </div>
+        <div class="col-md-4">
+          <img src="image/3.jpg" class="img-fluid shadow-sm" alt="Installation 3">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="py-5">
+    <div class="container">
+      <div class="text-center mb-4">
+        <h2>Contact Us</h2>
+        <p class="text-muted">Get in touch for custom solar solutions</p>
+      </div>
+      <div class="row justify-content-center">
+        <div class="col-md-6">
+          <form>
+            <div class="mb-3">
+              <input type="text" class="form-control" placeholder="Your Name" required>
+            </div>
+            <div class="mb-3">
+              <input type="email" class="form-control" placeholder="Your Email" required>
+            </div>
+            <div class="mb-3">
+              <textarea class="form-control" rows="4" placeholder="Your Message"></textarea>
+            </div>
+            <button class="btn btn-warning w-100">Send Message</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Quote Modal -->
+  <div class="modal fade" id="quoteModal" tabindex="-1">
+    <div class="modal-dialog">
+      <div class="modal-content">
+        <div class="modal-header bg-warning text-dark">
+          <h5 class="modal-title fw-bold">Request a Quote</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body">
+          <form>
+            <div class="mb-3">
+              <label class="form-label">Full Name</label>
+              <input type="text" class="form-control" placeholder="Enter your name" required>
+            </div>
+            <div class="mb-3">
+              <label class="form-label">Email Address</label>
+              <input type="email" class="form-control" placeholder="Enter your email" required>
+            </div>
+            <div class="mb-3">
+              <label class="form-label">Select Package</label>
+              <select class="form-select">
+                <option>Home Package</option>
+                <option>Business Package</option>
+                <option>Industrial Package</option>
+              </select>
+            </div>
+            <div class="mb-3">
+              <label class="form-label">Additional Details</label>
+              <textarea class="form-control" rows="3" placeholder="Tell us about your requirements"></textarea>
+            </div>
+            <button type="submit" class="btn btn-warning w-100">Submit Request</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Debajit Bordoloi Solutions. All rights reserved.</p>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
